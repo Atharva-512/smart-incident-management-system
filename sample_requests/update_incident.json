@@ -1,0 +1,5 @@
+{
+  "status": "RESOLVED",
+  "assignedTo": 2,
+  "description": "Issue resolved after restarting payment gateway service and clearing connection pool."
+}

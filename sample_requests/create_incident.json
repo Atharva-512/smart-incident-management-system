@@ -1,0 +1,8 @@
+{
+  "title": "Payment gateway timeout",
+  "description": "Customers reporting checkout failures due to payment gateway timeouts",
+  "severity": "HIGH",
+  "status": "OPEN",
+  "reportedBy": 1,
+  "assignedTo": 2
+}
